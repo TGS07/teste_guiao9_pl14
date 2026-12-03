@@ -33,7 +33,7 @@ public class LisboaMeninaEMocaMenina2 {
         cidadeMulherDaMinhaVida();
         // Atenção: isto chama a versão lenta (de depuração). Assim demora uma
         // eternidade...
-        LisboaNoMeuAmorDeitada.lisboaNoMeuAmorDeitada();
+        LisboaNoMeuAmorDeitada.lisboaNoMeuAmorDeitada(true);
         LisboaNoMeuAmorDeitada.cidadeMulherDaMinhaVida();
     }
 

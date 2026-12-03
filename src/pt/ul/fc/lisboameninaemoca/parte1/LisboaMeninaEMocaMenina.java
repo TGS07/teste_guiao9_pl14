@@ -48,7 +48,7 @@ public class LisboaMeninaEMocaMenina {
         cidadeMulherDaMinhaVida();
         // Este atraso serve apenas para testar. Mudar para 0 quando acabarem os testes, senão fica
         // tudo lentíssimo!
-        NoTerreiroEuPassoPorTi.noTerreiroEuPassoPorTi(1000 * 5);
+        NoTerreiroEuPassoPorTi.noTerreiroEuPassoPorTi(0);
     }
 
     public static void cidadeMulherDaMinhaVida() {
